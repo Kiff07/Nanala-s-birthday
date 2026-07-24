@@ -15,6 +15,7 @@ import g6 from "@/assets/g6.jpg";
 import g7 from "@/assets/g7.jpg";
 import g8 from "@/assets/g8.jpg";
 
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -189,14 +190,14 @@ function Hero({ onStart }: { onStart: () => void }) {
 
 // ---------- Photo gallery ----------
 const PHOTOS = [
-  { src: g1, caption: "petals — soft, like you", span: "row-span-2" },
-  { src: g2, caption: "Masiso kely xD", span: "" },
-  { src: g5, caption: "make a wish 🎂", span: "" },
-  { src: g3, caption: "Kiala jejo", span: "row-span-2" },
+  { src: g1, caption: "L'élégance dans tout les détails", span: "row-span-2" },
+  { src: g2, caption: "Mamy kely xD", span: "" },
+  { src: g5, caption: "beautifull girl 💗", span: "row-span-2" },
+  { src: g3, caption: "up up slaaayy", span: "row-span-2" },
   { src: g4, caption: "every flower is for you", span: "" },
-  { src: g6, caption: "the night we stayed too long", span: "col-span-2" },
-  { src: g8, caption: "up, up, and away", span: "" },
-  { src: g7, caption: "words I keep rewriting", span: "" },
+  { src: g6, caption: "my star", span: "col-span-2" },
+  { src: g8, caption: "petals — soft, like you", span: "" },
+  { src: g7, caption: "haven't the words, just love U ", span: "" },
 ];
 
 function Gallery({ onTap }: { onTap: (e: React.MouseEvent) => void }) {
@@ -369,19 +370,19 @@ function VideoShowcase() {
 const LETTERS = [
   {
     title: "the first time",
-    body: "I knew something was different the moment you laughed at something only I thought was funny. I've been quietly collecting those moments ever since.",
+    body: "Je me souviens toujours de la date de notre tout 1er et 2e kiss xD. C'etait adorable et si intense. T'es si magnifique",
   },
   {
     title: "things I love",
-    body: "Your handwriting. The way you pause before saying something important. How you somehow remember every tiny thing I mention in passing. The 2am voice notes.",
+    body: "Your hand in mine. I love how our fingers fit like they've known each other forever. Our hug, I put the noise of the world down, and I just breathe you in.",
   },
   {
     title: "a small confession",
-    body: "Yes, I do practice things I want to say to you in the shower. No, I do not always remember them. But the feeling behind them — always there.",
+    body: "I didn't expect this: but falling for you is the most beautiful thing that's ever happened to me. I need to tell you, I'm better on the days I get to hold your hand",
   },
   {
     title: "a promise",
-    body: "I can't promise to be perfect. But I can promise good coffee, terrible jokes, and someone who looks at you like you hung the moon — because, frankly, you did.",
+    body: "I can't promise to be perfect. But I can promise good moment(refa manaiky enao xD), terrible jokes, and someone who looks at you like you hung the moon — because, kikie kiff, you did.",
   },
 ];
 
@@ -560,7 +561,7 @@ function Proposal({
           {pleas === 0 ? (
             <>
               I know I can be a bit of a chaos goblin who sends memes at 3am — but
-              I promise to bring you coffee, listen properly, and laugh at all
+              I promise to bring you pizza, listen properly, and laugh at all
               your jokes (even the bad ones)… if you say yes.
             </>
           ) : (
@@ -698,7 +699,7 @@ function Celebration() {
                 you caught them all 💞
               </p>
               <p className="mt-3 text-sm text-foreground/70">
-                just like you caught my heart — effortlessly.
+                just like you caught my heart — effortlessly. Muaaaaaah
               </p>
             </motion.div>
           ) : (
